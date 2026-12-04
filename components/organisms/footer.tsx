@@ -28,6 +28,8 @@ const COMPANY = [
 const RESOURCES = [
   { href: '/estimate',    label: 'Cost Estimator' },
   { href: '/website-cost-india', label: 'Website Cost Guide' },
+  { href: '/websites-for', label: 'Websites by Industry' },
+  { href: '/try-editing', label: 'Try the Editor Demo' },
   { href: '/brief',       label: 'Brief Generator' },
   { href: '/maintenance', label: 'Maintenance Plans' },
   { href: '/start',       label: 'Getting Started' },

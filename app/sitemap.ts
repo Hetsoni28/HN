@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next';
 import { getProjects, getPosts, getServices } from '@/lib/content';
+import { INDUSTRIES } from '@/lib/industries';
 
 const BASE = process.env.NEXT_PUBLIC_SITE_URL && !process.env.NEXT_PUBLIC_SITE_URL.includes('localhost')
   ? process.env.NEXT_PUBLIC_SITE_URL
@@ -15,6 +16,9 @@ const STATIC_ROUTES: MetadataRoute.Sitemap = [
   { url: `${BASE}/compare`,       lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
   { url: `${BASE}/showreel`,      lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
   { url: `${BASE}/website-cost-india`, lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+  { url: `${BASE}/websites-for`,  lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
+  ...INDUSTRIES.map((i) => ({ url: `${BASE}/websites-for/${i.slug}`, lastModified: new Date(), changeFrequency: 'monthly' as const, priority: 0.8 })),
+  { url: `${BASE}/try-editing`,   lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },
   { url: `${BASE}/estimate`,      lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
   { url: `${BASE}/brief`,         lastModified: new Date(), changeFrequency: 'monthly', priority: 0.8 },
   { url: `${BASE}/referral`,      lastModified: new Date(), changeFrequency: 'monthly', priority: 0.7 },

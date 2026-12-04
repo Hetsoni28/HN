@@ -7,7 +7,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import {
   Globe, AppWindow, Smartphone, BrainCircuit, Cloud, ShoppingCart, Code2, Palette,
   Users, Workflow, Scale, Briefcase, Newspaper, Film, Calculator, FileText, Gift, Wrench,
-  ChevronDown, ArrowRight, ArrowUpRight, Phone, Mail, Clock, type LucideIcon,
+  ChevronDown, ArrowRight, ArrowUpRight, Phone, Mail, Clock, Store, Pencil, type LucideIcon,
 } from 'lucide-react';
 import { Logo } from '@/components/atoms/logo';
 
@@ -24,6 +24,8 @@ const SERVICES_MENU: MenuItem[] = [
   { label: 'E-Commerce',          href: '/services/e-commerce',          desc: 'Online stores with secure checkout',       icon: ShoppingCart },
   { label: 'Custom Software',     href: '/services/custom-software',     desc: 'CRM, ERP and workflow systems',            icon: Code2 },
   { label: 'UI/UX Design',        href: '/services/ui-ux-design',        desc: 'Research, prototypes and design systems',  icon: Palette },
+  { label: 'Websites by Industry', href: '/websites-for',                 desc: 'Jewellers, salons, restaurants and more',  icon: Store },
+  { label: 'Try the Editor',      href: '/try-editing',                  desc: 'Edit a sample website yourself',           icon: Pencil },
 ];
 
 const COMPANY_MENU: { heading: string; items: MenuItem[] }[] = [

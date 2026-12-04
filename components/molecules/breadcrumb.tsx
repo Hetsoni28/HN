@@ -17,6 +17,8 @@ const LABELS: Record<string, string> = {
   referral:    'Refer & Earn',
   maintenance: 'Maintenance Plans',
   'website-cost-india': 'Website Cost Guide',
+  'websites-for': 'Websites by Industry',
+  'try-editing': 'Try the Editor',
 };
 
 function toLabel(segment: string): string {

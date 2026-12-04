@@ -14,6 +14,7 @@ import { AboutSection }       from '@/components/organisms/about-section';
 import { FaqSection }         from '@/components/organisms/faq-section';
 import { FinalCta }           from '@/components/organisms/final-cta';
 import { GithubActivity }     from '@/components/organisms/github-activity';
+import { EditAndIndustries }  from '@/components/organisms/edit-and-industries';
 
 import { FAQPageJsonLd }       from '@/components/molecules/structured-data';
 
@@ -48,6 +49,7 @@ export default async function Home() {
       <WhatWeBuild />
       <FeaturedWork projects={projects} />
       <WhyHN />
+      <EditAndIndustries />
       <ServicesSection />
       <ProcessSection />
       <TechSection />
