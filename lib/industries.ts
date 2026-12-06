@@ -17,6 +17,8 @@ export type Industry = {
   keywords: string[];
   h1: string;
   intro: string;
+  /** Where our real projects for this industry are; shown under "Real work". */
+  local?: string;
   /** Live project names in Sanity (exact match). */
   projects: string[];
   features: { title: string; body: string }[];
@@ -50,7 +52,8 @@ export const INDUSTRIES: Industry[] = [
     title: 'Website Design for Jewellers & Jewellery Shops',
     description:
       'Jewellery shop websites with a catalogue by collection, product pages, wishlist and WhatsApp enquiries. See real jewellery websites we built in Gujarat.',
-    keywords: ['jewellery website design', 'website for jewellery shop', 'jeweller website India', 'jewellery catalogue website', 'jewellery website Ahmedabad'],
+    keywords: ['jewellery website design', 'website for jewellery shop', 'jeweller website India', 'jewellery catalogue website', 'jewellery website Ahmedabad', 'jewellery website Gujarat'],
+    local: 'We’ve built jewellery websites in Ahmedabad (Rajeshwari Jewellers, Shahibaug) and across Gujarat (Shri Hari Jewellers).',
     h1: 'Websites for jewellery shops',
     intro:
       'Show every design properly, sorted into collections, with an enquiry button on each piece. Customers browse your catalogue on their phone and message you on WhatsApp in one tap.',
@@ -82,6 +85,7 @@ export const INDUSTRIES: Industry[] = [
     description:
       'Websites for salons, spas and beauty academies: treatment menus, online booking, memberships, courses and product shops. See real salon websites we built.',
     keywords: ['salon website design', 'spa website design', 'beauty academy website', 'salon booking website India', 'salon website Ahmedabad'],
+    local: 'Angel Touch is a women-only Ayurvedic salon and beauty academy in Satellite, Ahmedabad.',
     h1: 'Websites for salons, spas and beauty academies',
     intro:
       'Show your treatments, take bookings and sell your products from one website that looks as good as your salon. Built around how your business actually runs.',
@@ -112,7 +116,8 @@ export const INDUSTRIES: Industry[] = [
     title: 'Website Design for Restaurants & Cloud Kitchens',
     description:
       'Restaurant and cloud kitchen websites with digital menus, online ordering and WhatsApp orders, and no commission on your own site. See a real food website.',
-    keywords: ['restaurant website design', 'cloud kitchen website', 'online ordering website India', 'restaurant website Ahmedabad', 'food ordering website'],
+    keywords: ['restaurant website design', 'cloud kitchen website', 'online ordering website India', 'restaurant website Ahmedabad', 'food ordering website', 'cloud kitchen website Ahmedabad'],
+    local: 'OVOW Foods is a pure-vegetarian cloud kitchen in Ahmedabad.',
     h1: 'Websites for restaurants and cloud kitchens',
     intro:
       'Your own menu and ordering website, so regular customers can order from you directly. Update the menu and prices yourself whenever they change.',
@@ -143,7 +148,8 @@ export const INDUSTRIES: Industry[] = [
     title: 'Website Design for Healthcare & Pharma Companies',
     description:
       'Websites for pharma companies, healthcare brands and clinics: product portfolios, divisions, manufacturing pages and enquiry forms. See a real example.',
-    keywords: ['pharma website design', 'healthcare website design India', 'pharmaceutical company website', 'medical website Ahmedabad', 'clinic website design'],
+    keywords: ['pharma website design', 'healthcare website design India', 'pharmaceutical company website', 'medical website Ahmedabad', 'clinic website design', 'pharma website design Ahmedabad'],
+    local: 'Revora Healthcare is a pharmaceutical company in Ahmedabad.',
     h1: 'Websites for healthcare and pharma companies',
     intro:
       'A professional website that explains your brands, divisions and quality standards clearly, to doctors, distributors and partners.',
@@ -174,6 +180,7 @@ export const INDUSTRIES: Industry[] = [
     description:
       'Portfolio websites for interior designers and architects: projects by type, large galleries, services and enquiry forms. See a real interior design site.',
     keywords: ['interior designer website', 'interior design portfolio website', 'architect website design', 'interior design website Ahmedabad'],
+    local: 'RK Interior Design is an interior design studio in Ahmedabad.',
     h1: 'Websites for interior designers',
     intro:
       'Your work sells your studio. A portfolio website that shows each project properly, with large photos, and turns visitors into enquiries.',

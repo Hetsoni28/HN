@@ -86,8 +86,14 @@ export default async function IndustryPage({ params }: { params: Promise<{ indus
                 <SectionTitle
                   eyebrow="Real work"
                   title={projects.length > 1 ? `Real ${ind.business} websites we've built` : `A real ${ind.business} website we've built`}
-                  intro="Live websites, not mock-ups. Open them on your phone and try them."
+                  intro={`${ind.local ? `${ind.local} ` : ''}Live websites, not mock-ups. Open them on your phone and try them.`}
                 />
+                {ind.local && (
+                  <p className="-mt-4 mb-8 text-sm font-semibold text-slate-600">
+                    See our work in{' '}
+                    <Link href="/website-development/ahmedabad" className="text-[#0041CC] hover:underline">Ahmedabad</Link>
+                  </p>
+                )}
                 <ul className={`grid gap-6 ${projects.length > 1 ? 'md:grid-cols-2' : ''}`}>
                   {projects.map((p) => (
                     <li key={p.url} className="overflow-hidden rounded-2xl border border-[#E2E5F1] bg-white">

@@ -13,12 +13,13 @@ const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL && !process.env.NEXT_PUBLIC_SI
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: 'Web & App Development Company in India | HN Tech',
+    default: 'Web & App Development Company in Ahmedabad | HN Tech',
     template: '%s | HN Tech',
   },
   description:
-    'HN Tech is a web and app development company in India building custom websites, web apps, SaaS platforms, mobile apps and AI solutions for businesses.',
+    'HN Tech is a web and app development company in Ahmedabad, building websites, web apps, mobile apps and AI for businesses across India and worldwide.',
   keywords: [
+    'web development company in Ahmedabad',
     'web development company in India',
     'app development company in India',
     'software development company',
@@ -36,9 +37,9 @@ export const metadata: Metadata = {
   alternates: { canonical: SITE_URL },
   openGraph: {
     type: 'website', locale: 'en_IN', url: SITE_URL, siteName: 'HN Tech',
-    title: 'Web & App Development Company in India | HN Tech',
+    title: 'Web & App Development Company in Ahmedabad | HN Tech',
     description:
-      'HN Tech is a web and app development company in India building custom websites, web apps, SaaS platforms, mobile apps and AI solutions for businesses.',
+      'HN Tech is a web and app development company in Ahmedabad, building websites, web apps, mobile apps and AI for businesses across India and worldwide.',
     images: [DEFAULT_OG_IMAGE],
   },
   // No title/description here: X falls back to each page's og:title / og:description.

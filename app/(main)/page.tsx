@@ -19,11 +19,12 @@ import { EditAndIndustries }  from '@/components/organisms/edit-and-industries';
 import { FAQPageJsonLd }       from '@/components/molecules/structured-data';
 
 export const metadata: Metadata = pageMetadata({
-  title: { absolute: 'Web & App Development Company in India | HN Tech' },
+  title: { absolute: 'Web & App Development Company in Ahmedabad | HN Tech' },
   description:
-    'HN Tech is a web and app development company in India building custom websites, web apps, SaaS platforms, mobile apps and AI solutions for businesses.',
+    'HN Tech is a web and app development company in Ahmedabad, building websites, web apps, mobile apps and AI for businesses across India and worldwide.',
   path: '/',
   keywords: [
+    'web development company in Ahmedabad',
     'web development company in India',
     'app development company in India',
     'custom software development company',

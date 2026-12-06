@@ -57,6 +57,8 @@ const nextConfig: NextConfig = {
   // ── Canonical service & case-study redirects ─────────────────────────────
   async redirects() {
     return [
+      // City pages live under /website-development/[city]; the bare path goes to the service page
+      { source: '/website-development', destination: '/services/websites', permanent: true },
       // Legacy service slugs -> canonical service routes
       { source: '/services/web-development', destination: '/services/websites', permanent: true },
       { source: '/services/web-app-development', destination: '/services/web-applications', permanent: true },

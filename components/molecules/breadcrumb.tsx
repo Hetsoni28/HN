@@ -18,6 +18,7 @@ const LABELS: Record<string, string> = {
   maintenance: 'Maintenance Plans',
   'website-cost-india': 'Website Cost Guide',
   'websites-for': 'Websites by Industry',
+  'website-development': 'Website Development',
   'try-editing': 'Try the Editor',
 };
 
