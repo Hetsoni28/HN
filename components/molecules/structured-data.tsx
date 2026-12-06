@@ -35,6 +35,7 @@ export function OrganizationJsonLd() {
     ],
     address: {
       '@type': 'PostalAddress',
+      addressLocality: 'Ahmedabad',
       addressRegion: 'Gujarat',
       addressCountry: 'IN',
     },
@@ -192,6 +193,7 @@ export function ProfessionalServiceJsonLd() {
     email: 'contact.hntech.in@gmail.com',
     address: {
       '@type': 'PostalAddress',
+      addressLocality: 'Ahmedabad',
       addressRegion: 'Gujarat',
       addressCountry: 'IN',
     },

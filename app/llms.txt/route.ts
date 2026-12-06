@@ -14,7 +14,7 @@ export async function GET() {
   const lines = [
     '# HN Tech (Human Network Tech)',
     '',
-    '> HN Tech is a web and app development company in Gujarat, India, founded in 2026 by Het Soni and Neel Patel. It designs and builds custom websites, online stores, web apps, SaaS platforms, mobile apps and AI solutions. Every website comes with a content editor (Sanity CMS), so clients update their own text, photos, products and prices without paying for each change.',
+    '> HN Tech is a web and app development company in Ahmedabad, Gujarat, India, working with clients across India and worldwide. It was founded in 2026 by Het Soni and Neel Patel. It designs and builds custom websites, online stores, web apps, SaaS platforms, mobile apps and AI solutions. Every website comes with a content editor (Sanity CMS), so clients update their own text, photos, products and prices without paying for each change.',
     '',
     '## Contact',
     '',
