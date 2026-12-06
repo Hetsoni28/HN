@@ -1,8 +1,11 @@
 import fs from 'fs';
 import path from 'path';
 
-process.env.NEXT_PUBLIC_SANITY_PROJECT_ID = 'zpuvaooc';
-process.env.NEXT_PUBLIC_SANITY_DATASET = 'production';
+// Reads the Sanity project from .env.local. Run with: npx tsx --env-file=.env.local scripts/generate-seed.ts
+if (!process.env.NEXT_PUBLIC_SANITY_PROJECT_ID) {
+  throw new Error('NEXT_PUBLIC_SANITY_PROJECT_ID is not set. Run with --env-file=.env.local');
+}
+process.env.NEXT_PUBLIC_SANITY_DATASET ??= 'production';
 
 import {
   FALLBACK_SERVICES,
