@@ -9,7 +9,7 @@ import { CmsDemo } from '@/components/organisms/cms-demo';
 export const metadata: Metadata = pageMetadata({
   title: 'Try Editing a Website Yourself',
   description:
-    'Change the name, prices, photos and offers on a sample website and publish it. Every HN Tech website comes with a content editor, so you update it yourself.',
+    'Change the name, prices, photos and offers on a sample website, then publish. Every HN Tech website comes with an editor so you can update it yourself.',
   path: '/try-editing',
 });
 

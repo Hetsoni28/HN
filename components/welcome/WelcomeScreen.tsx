@@ -138,7 +138,7 @@ export function WelcomeScreen({ onComplete }: WelcomeScreenProps) {
         animate={phase === 'leaving' ? { scale: 0.94, opacity: 0 } : { scale: 1, opacity: 1 }}
         transition={{ duration: 0.45, ease: EASE_CURTAIN }}
       >
-        <motion.h1
+        <motion.p
           className="text-center font-black uppercase leading-[0.95] tracking-tight text-[#0B111E]"
           style={{ fontFamily: 'var(--font-space-grotesk)', fontSize: 'clamp(2.25rem, 7vw, 5.25rem)' }}
           initial={{ opacity: 0, y: 20 }}
@@ -146,7 +146,7 @@ export function WelcomeScreen({ onComplete }: WelcomeScreenProps) {
           transition={{ duration: 0.7, ease: EASE_OUT }}
         >
           Connect the network
-        </motion.h1>
+        </motion.p>
         <motion.p
           className="mt-3 text-[11px] font-semibold uppercase tracking-[0.4em] text-slate-500 sm:text-xs"
           initial={{ opacity: 0 }}

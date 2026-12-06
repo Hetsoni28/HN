@@ -13,7 +13,7 @@ export const revalidate = 86400;
 export const metadata: Metadata = pageMetadata({
   title: 'Websites by Industry',
   description:
-    'Custom websites for jewellers, salons and spas, restaurants and cloud kitchens, healthcare and pharma companies, and interior designers, with real projects for each.',
+    'Custom websites for jewellers, salons, restaurants, cloud kitchens, healthcare companies and interior designers, with real projects for each industry.',
   path: '/websites-for',
 });
 

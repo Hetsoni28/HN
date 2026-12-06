@@ -12,7 +12,7 @@ import { FAQPageJsonLd, BreadcrumbJsonLd } from '@/components/molecules/structur
 export const metadata: Metadata = pageMetadata({
   title: 'Website Development Cost in India (2026 Guide)',
   description:
-    'How much does a website, web app, e-commerce store or mobile app cost in India? Our real price ranges, add-on costs, worked examples and what changes the price.',
+    'What does a website, web app, online store or mobile app cost in India? Real 2026 price ranges, add-on costs, worked examples and what changes the price.',
   path: '/website-cost-india',
   keywords: [
     'website development cost in India',

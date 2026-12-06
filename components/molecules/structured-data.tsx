@@ -29,7 +29,6 @@ export function OrganizationJsonLd() {
         sameAs: [
           'https://github.com/Hetsoni28',
           'https://www.linkedin.com/in/soni-het-9b6b30360/',
-          'https://twitter.com/hetsoni',
         ],
       },
       { '@type': 'Person', name: 'Neel Patel', jobTitle: 'Co-Founder & Technology Lead' },
@@ -201,20 +200,11 @@ export function ProfessionalServiceJsonLd() {
       latitude: 23.0225,
       longitude: 72.5714,
     },
-    openingHoursSpecification: [
-      {
-        '@type': 'OpeningHoursSpecification',
-        dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'],
-        opens: '09:00',
-        closes: '20:00',
-      },
-    ],
     areaServed: [
       { '@type': 'Country', name: 'India' },
       { '@type': 'Country', name: 'United States' },
       { '@type': 'Country', name: 'United Kingdom' },
       { '@type': 'Country', name: 'United Arab Emirates' },
-      { '@type': 'Country', name: 'Worldwide' },
     ],
     hasOfferCatalog: {
       '@type': 'OfferCatalog',
@@ -303,3 +293,45 @@ export function FAQPageJsonLd({
   );
 }
 
+
+/* ── Case study (CreativeWork) ── */
+export function CaseStudyJsonLd({
+  name,
+  description,
+  url,
+  image,
+  industry,
+  technology,
+  liveUrl,
+}: {
+  name: string;
+  description?: string;
+  url: string;
+  image?: string;
+  industry?: string;
+  technology?: string[];
+  liveUrl?: string;
+}) {
+  const data = {
+    '@context': 'https://schema.org',
+    '@type': 'CreativeWork',
+    '@id': `${url}#case-study`,
+    name,
+    headline: `${name} case study`,
+    description,
+    url,
+    ...(image ? { image } : {}),
+    creator: { '@id': `${SITE_URL}/#organization` },
+    publisher: { '@id': `${SITE_URL}/#organization` },
+    inLanguage: 'en-IN',
+    ...(industry ? { about: industry } : {}),
+    ...(technology?.length ? { keywords: technology.join(', ') } : {}),
+    ...(liveUrl ? { mentions: { '@type': 'WebSite', name, url: liveUrl } } : {}),
+  };
+  return (
+    <script
+      type="application/ld+json"
+      dangerouslySetInnerHTML={{ __html: JSON.stringify(data) }}
+    />
+  );
+}

@@ -49,7 +49,7 @@ export const INDUSTRIES: Industry[] = [
     business: 'jewellery shop',
     title: 'Website Design for Jewellers & Jewellery Shops',
     description:
-      'Custom websites for jewellery shops in Gujarat and across India: catalogue by collection, product pages, wishlist and WhatsApp enquiries. See our real jewellery projects.',
+      'Jewellery shop websites with a catalogue by collection, product pages, wishlist and WhatsApp enquiries. See real jewellery websites we built in Gujarat.',
     keywords: ['jewellery website design', 'website for jewellery shop', 'jeweller website India', 'jewellery catalogue website', 'jewellery website Ahmedabad'],
     h1: 'Websites for jewellery shops',
     intro:
@@ -80,7 +80,7 @@ export const INDUSTRIES: Industry[] = [
     business: 'salon',
     title: 'Website Design for Salons, Spas & Beauty Academies',
     description:
-      'Custom websites for salons, spas and beauty academies: treatment menus, appointment booking, memberships, courses and product shops. See our real salon projects.',
+      'Websites for salons, spas and beauty academies: treatment menus, online booking, memberships, courses and product shops. See real salon websites we built.',
     keywords: ['salon website design', 'spa website design', 'beauty academy website', 'salon booking website India', 'salon website Ahmedabad'],
     h1: 'Websites for salons, spas and beauty academies',
     intro:
@@ -111,7 +111,7 @@ export const INDUSTRIES: Industry[] = [
     business: 'restaurant',
     title: 'Website Design for Restaurants & Cloud Kitchens',
     description:
-      'Custom websites for restaurants, cafés and cloud kitchens: digital menus, online ordering and WhatsApp orders, with no commission on your own website. See our real food project.',
+      'Restaurant and cloud kitchen websites with digital menus, online ordering and WhatsApp orders, and no commission on your own site. See a real food website.',
     keywords: ['restaurant website design', 'cloud kitchen website', 'online ordering website India', 'restaurant website Ahmedabad', 'food ordering website'],
     h1: 'Websites for restaurants and cloud kitchens',
     intro:
@@ -142,7 +142,7 @@ export const INDUSTRIES: Industry[] = [
     business: 'healthcare business',
     title: 'Website Design for Healthcare & Pharma Companies',
     description:
-      'Custom websites for pharmaceutical companies, healthcare brands and clinics: product portfolios, divisions, manufacturing and enquiry forms. See our real healthcare project.',
+      'Websites for pharma companies, healthcare brands and clinics: product portfolios, divisions, manufacturing pages and enquiry forms. See a real example.',
     keywords: ['pharma website design', 'healthcare website design India', 'pharmaceutical company website', 'medical website Ahmedabad', 'clinic website design'],
     h1: 'Websites for healthcare and pharma companies',
     intro:
@@ -172,7 +172,7 @@ export const INDUSTRIES: Industry[] = [
     business: 'interior design studio',
     title: 'Website Design for Interior Designers & Architects',
     description:
-      'Portfolio websites for interior designers and architects: projects by type, large galleries, services and enquiry forms. See our real interior design project.',
+      'Portfolio websites for interior designers and architects: projects by type, large galleries, services and enquiry forms. See a real interior design site.',
     keywords: ['interior designer website', 'interior design portfolio website', 'architect website design', 'interior design website Ahmedabad'],
     h1: 'Websites for interior designers',
     intro:

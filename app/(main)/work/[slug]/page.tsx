@@ -10,7 +10,8 @@ import {
   CaseStudyNext,
   CaseStudyCta,
 } from '@/components/organisms/case-study-sections';
-import { BreadcrumbJsonLd } from '@/components/molecules/structured-data';
+import { BreadcrumbJsonLd, CaseStudyJsonLd } from '@/components/molecules/structured-data';
+import { urlFor } from '@/sanity/lib/image';
 import { pageMetadata, cmsTitle, SITE_URL } from '@/lib/seo';
 
 /* ── ISR — rebuild every 1 hour at most ── */
@@ -56,6 +57,15 @@ export default async function CaseStudyPage({
 
   return (
     <article>
+      <CaseStudyJsonLd
+        name={project.title}
+        description={project.seoDescription ?? project.shortDescription}
+        url={`${SITE_URL}/work/${slug}`}
+        image={project.heroImage?.asset ? urlFor(project.heroImage).width(1200).height(630).fit('crop').url() : undefined}
+        industry={project.industry ?? project.category}
+        technology={project.technology}
+        liveUrl={project.liveUrl}
+      />
       <BreadcrumbJsonLd items={[
         { name: 'Home', url: SITE_URL },
         { name: 'Work', url: `${SITE_URL}/work` },

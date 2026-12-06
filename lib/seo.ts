@@ -24,7 +24,17 @@ const MAX_TITLE = 60;
 
 /** Trim a description to Google's ~155 character snippet length. */
 export function clampDescription(text: string, max = 155): string {
-  return text.length > max ? `${text.slice(0, max - 3).trim()}...` : text;
+  let clean = text.replace(/\s+/g, ' ').trim();
+  // Text saved already cut off ("...and a produ..."): drop the broken last word.
+  if (/(\.\.\.|…)$/.test(clean)) {
+    clean = `${clean.replace(/(\.\.\.|…)$/, '').replace(/\s+\S*$/, '').replace(/[,;:–—-]+$/, '').trim()}…`;
+  }
+  if (clean.length <= max) return clean;
+  const cut = clean.slice(0, max);
+  // Prefer ending on a full sentence; otherwise end on a whole word.
+  const sentence = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('! '), cut.lastIndexOf('? '));
+  if (sentence >= 90) return cut.slice(0, sentence + 1);
+  return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:–—-]+$/, '').trim()}…`;
 }
 
 /**
@@ -33,8 +43,13 @@ export function clampDescription(text: string, max = 155): string {
  * run past ~60 characters and get truncated in search results.
  */
 export function cmsTitle(raw: string): Metadata['title'] {
-  const clean = raw.replace(/\s*[|–—-]\s*HN(\s+tech)?\s*$/i, '').trim();
-  return clean.length + TITLE_SUFFIX.length > MAX_TITLE ? { absolute: clean } : clean;
+  let clean = raw.replace(/\s*[|–—-]\s*HN(\s+tech)?\s*$/i, '').trim();
+  // Still too long on its own: keep whole words up to the limit, without a dangling "&" or dash.
+  if (clean.length > MAX_TITLE) {
+    clean = clean.slice(0, MAX_TITLE + 1);
+    clean = clean.slice(0, clean.lastIndexOf(' ')).replace(/[\s&,|–—-]+$/, '').trim();
+  }
+  return clean.length + TITLE_SUFFIX.length > MAX_TITLE || /\bHN Tech\b/i.test(clean) ? { absolute: clean } : clean;
 }
 
 type OpenGraph = NonNullable<Metadata['openGraph']>;
@@ -59,15 +74,17 @@ export function pageMetadata({
 }): Metadata {
   const url = path === '/' ? SITE_URL : `${SITE_URL}${path}`;
   const desc = clampDescription(description);
+  // A title that already names the brand skips the " | HN Tech" template.
+  const finalTitle = typeof title === 'string' && /\bHN Tech\b/i.test(title) ? { absolute: title } : title;
   const ogTitle =
-    typeof title === 'string'
-      ? `${title}${TITLE_SUFFIX}`
-      : title && 'absolute' in title
-        ? title.absolute
+    typeof finalTitle === 'string'
+      ? `${finalTitle}${TITLE_SUFFIX}`
+      : finalTitle && 'absolute' in finalTitle
+        ? finalTitle.absolute
         : SITE_NAME;
 
   return {
-    title,
+    title: finalTitle,
     description: desc,
     ...(keywords ? { keywords } : {}),
     alternates: { canonical: url },
